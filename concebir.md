@@ -13,8 +13,9 @@ Como ya habíamos mencionado los tráficos las llegadas tarde & muchos inconveni
 Bogotá es la ciudad con más motocicletas en Colombia: se estima que hay alrededor de 500.000, lo que implica una por cada cuatro carros particulares. Del 2003 al 2012, el número de motos que circulan en la ciudad creció a un ritmo de 30 por ciento al año. Y entre el 2013 y el 2016, el aumento fue del 21 por ciento.
 
 # Identificación de los interesados 
-Esto no puede servir para una gran parte de la ciudad:
-##  Motociclistas  
-##  Taxistas 
-##  particulares  
+Esto no puede servir para una gran parte de la ciudad:  
+1. Motociclistas
+2.Taxistas  
+3. particulares  
 
+# Visión 
