@@ -14,5 +14,5 @@ Bogotá es la ciudad con más motocicletas en Colombia: se estima que hay alrede
 
 # Identificación de los interesados 
 Esto no puede servir para una gran parte de la ciuda:
-### motociclistas ### Taxistas ### Particulares 
+ ###  motociclistas  ###  Taxistas  ###  Particulares 
 
