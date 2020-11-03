@@ -14,8 +14,14 @@ Bogotá es la ciudad con más motocicletas en Colombia: se estima que hay alrede
 
 # Identificación de los interesados 
 Esto no puede servir para una gran parte de la ciudad:  
-1. Motociclistas
-2.Taxistas  
-3. particulares  
+ Motociclistas
+Taxistas  
+ particulares  
 
-# Visión 
+# Visión
+Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin tener ninguna dificultad o percance para salir a tu trabajo,estudio & o llegar a tiempo a tu casa puedes tomar rutas alternas para que evites tráficos & accidentes mientras conduces & puedas avisarles  a tus familiares amigos o desconocidos para que eviten tener percances
+
+1. Motociclistas:estos son la mayoría de accidentes debemos mejor que los motocicletas sean menos accidentes & tarara de reducir sus intenciones
+2. Taxistas : esto los puede guiar para que tengas vías alternas & pueda como recoger pueda llevar a su pasajero con toda seguridad 
+3. particularices : esto les ayuda a que eviten llegar tarde a sus trabajos o casa estudio o empresa para poder tener una mejor calidad de desplazamiento. 
+
