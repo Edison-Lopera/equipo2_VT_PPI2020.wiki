@@ -23,12 +23,6 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 # <table>
 <tr>
 <td>Rol</td>
-<td>Características<td>
-<td>Razón</td>
-<td>Criterios de aceptación </td>
-<td>Contexto</td>
-<td>Evento</td>
-<td>Comportamiento esperado</td>
 </tr>
 <tr>
 <td> 1. Motociclistas: </td>
@@ -46,14 +40,9 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 </tr>
 <tr>
 <td>3. particularices :</td>
-<td>esto les ayuda a que eviten llegar  </td>
-<td>tarde a sus trabajos o casa estudio o empresa </td>
-<td>  para poder tener una mejor calidad de desplazamiento. </td>
-<td> </td>
-<td> </td>
-<td> </td>
-</tr>
-<tr> 
+<td>esto les ayuda a que eviten llegar tarde a sus trabajos o casa estudio o empresa para poder tener una mejor calidad de desplazamiento </td>
+<td> 
+
 
 
 </tr>
