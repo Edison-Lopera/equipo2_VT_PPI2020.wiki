@@ -57,45 +57,31 @@ Yo tome 5 personas para hacerles una pequeña encuesta sobre el proyecto que lle
 <td>Luz Estela Gonzalez </td>
 <td>Muy buen proyecto esto ayudara a que tomemos buenas rutas y evitemos contratiempos para llegar a nuestros hogares</td>
 <td>Yo pensaría utilizarlo en las empresas de taxi ya que son rutas para tener mas aseso a los pasajeros</td>
-<td></td>
-<td></td>
-</tr>
 <tr>
 <td>2. Jader Lopez</td>
 <td>Bombero</td>
 <td>Jader Lopez </td>
 <td>Pienso que  es importante ya que esto evitara que en los mimos tráficos se produzcan accidentes y retaces tus contratiempos</td>
 <td>Recomiendo los taxista y particulares ya que pude utilizarlo para desplazarse mientras hacen una carrera o utilizan el uber</td>
-<td></td>
-<td></td>
-</tr>
 <tr>
 <td>3.Juan Diego Rodas</td>
 <td>Viajero en moto</td>
 <td>Juan Rodas</td>
 <td>Este proyecto tiene un gran objetivo evitarte molestias retrasos y poderte desplatarse por la ciudad</td>
 <td> Este proyecto se puede ver reflejado en los motociclistas viajeros ya que nos permite desplazarnos alas carreteras</td>
-<td></td>
-<td></td>
-</tr>
 <tr> 
 <td>4.jairo Arango</td>
 <td>Taxista</td>   
 <td>Jairo</td> 
 <td>Este proyecto nos permite desplazarnos y tener mas posibilidades de tener oportunidad de tener trabajo y desplazarnos por la ciudad</td>
 <td>Pienso que se puede utilizar para todo tipo de veiculo para que se pueda desplazar por la ciudad</td>
-<td></td>
-</tr>
 <tr>
 <td>5.Oscar Olguin</td>
 <td>Uber</td>   
 <td>Oscarl Olguin</td> 
 <td>este proyecto nos permite recojer nuestros pasajeros evitando riesgos de sanción y de tardanza por el trafico</td>
 <td>Recomiendo todo tipo de veiculo para que pueda desplazarse y no tenga que llegar tarde a su destino</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
+
 </tr>
 
 </table>
