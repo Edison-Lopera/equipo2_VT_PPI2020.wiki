@@ -39,9 +39,16 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 <td></td>
 </tr>
 <tr>
-<td>3. particularices:</td>
-<td>esto les ayuda a que eviten llegar tarde a sus trabajos o casa estudio o empresa para poder tener una mejor calidad de desplazamiento </td>
-<td> 
+<td> <td>3. particularices:</td>
+<td>esto les ayuda a que eviten llegar tarde a sus trabajos o casa estudio o empresa para poder tener una mejor calidad de desplazamiento </td></td>
+<td> </td>
+<td></td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr> 
 
 
 
