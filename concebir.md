@@ -40,7 +40,7 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 </table>
 
 
-###  Validación con 5 usuarios 
+# Validación con 5 usuarios 
 
 
 
