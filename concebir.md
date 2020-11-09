@@ -25,25 +25,25 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 <td>Rol</td>
 </tr>
 <tr>
-<td> 1. Motociclistas: </td>
+<td>1.Motociclistas:</td>
 <td>estos son la mayoría de accidentes </td>
-<td>debemos mejor que los motocicletas sean menos </td>
-<td>accidentes & tarara de reducir sus intenciones </td>
- 
-<td>2. Taxistas :  </td>
-<td>esto los puede guiar para que tengas</td>
-<td> vías alternas & pueda como recoger pueda </td>
-<td> llevar a su pasajero con toda seguridad  </td>
-<td> </td>
+<td>debemos mejor que los motocicletas sean  </td>
+<td>menos accidentes & tarara de reducir</td>
+<td>sus intenciones<td>
+<td>2.Taxistas:</td>
+<td>esto los puede guiar para que</td>
+<td>tengas vías alternas & pueda como recoger pueda</td>
+<td>recoger pueda llevar a su pasajero</td>
+<td>con toda seguridad</td>
 <td> </td>
 <td></td>
 </tr>
 <tr>
 <td> <td>3. particularices:</td>
-<td>esto les ayuda a que eviten llegar tarde a sus trabajos o casa estudio o empresa para poder tener una mejor calidad de desplazamiento </td></td>
-<td> </td>
-<td></td>
-<td> </td>
+<td>esto les ayuda a que eviten  </td></td>
+<td>llegar tarde a sus trabajos o </td>
+<td> casa estudio o empresa para poder </td>
+<td> tener una mejor calidad de desplazamiento</td>
 <td> </td>
 <td> </td>
 <td> </td>
