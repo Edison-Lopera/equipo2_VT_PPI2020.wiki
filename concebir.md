@@ -41,6 +41,7 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 
 
 # Validación con 5 usuarios 
+yo tome 5 personas para hacerles una pequeña encuesta sobre el proyecto que llevo en curso y estas fueron sus respetas
 
 
 
