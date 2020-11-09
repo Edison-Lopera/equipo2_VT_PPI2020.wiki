@@ -31,49 +31,35 @@ Es una aplicación para que la sociedad pueda desplazarte de un lugar a otro sin
 <td>Comportamiento esperado</td>
 </tr>
 <tr>
-<td> 1. Como usuario de la pagina</td>
-<td>Deseo tener la posibilidad de tener otras
-opciones de investigación sobre el tema </td>
-<td>Para de esta forma poder obtener mas información
-la cual me podría ayudar en mi situación </td>
-<td>se tomara una pagina de información  similar </td>
-<td>Cuando la pagina este agregada el usuario podrá interactuar con ella  </td>
-<td>Al presionar el link de la pagina agregada</td>
-<td>Se abrirá otra pestaña la cual sera la pagina deseada</td>
+<td> 1. Motociclistas: </td>
+<td>estos son la mayoría de accidentes </td>
+<td>debemos mejor que los motocicletas sean menos </td>
+<td>accidentes & tarara de reducir sus intenciones </td>
+ 
+<td>2. Taxistas :  </td>
+<td>esto los puede guiar para que tengas</td>
+<td> vías alternas & pueda como recoger pueda </td>
+<td> llevar a su pasajero con toda seguridad  </td>
+<td> </td>
+<td> </td>
+<td></td>
 </tr>
 <tr>
-<td>2. Como usuario de la pagina </td>
-<td>Quisiera tener la posibilidad de ver un vídeo con la información de la pagina </td>
-<td>Porque de esta forma podre comprender mas la información </td>
-<td>Al recibir la necesidad  del usuario </td>
-<td>Se incluirá un vídeo el cual explique parte por parte la información </td>
-<td>Al incluir el vídeo a la pagina el usuario  podrá interactuar con el </td>
-<td>El usuario podrá ver el vídeo con la información de la pagina </td>
-</tr>
-<tr>
-<td>3. Como usuario de la pagina</td>
-<td>Quisiera verificar la eficacia de las ideas y consejos que se muestran en la pagina </td>
-<td>Para estar seguro de que los consejos e ideas si son viables </td>
-<td>Al tomar en cuenta la necesidad del usuario se podría hacer </td>
-<td>se hará pequeña encuesta, en la cual se le preguntara a 5 personas que piensas de las ideas y las reseñas se incluirán </td>
-<td>El usuario leerá las reseñas tanto buenas como malas y tomara la decisión  de seguirlas o no </td>
-<td>Culminar con la inquietud del usuario y darle una solución valida </td>
+<td>3. particularices :</td>
+<td>esto les ayuda a que eviten llegar  </td>
+<td>tarde a sus trabajos o casa estudio o empresa </td>
+<td>  para poder tener una mejor calidad de desplazamiento. </td>
+<td> </td>
+<td> </td>
+<td> </td>
 </tr>
 <tr> 
-<td>4. Como usuario de la pagina </td>
-<td>Como usuario desearía tener un atajo para comprender la información, como un audio o un vídeo que me explique mas a fondo la información de la pagina </td>   
-<td>Me parece que es un poco tedioso leer toda la información </td> 
-<td>Al saber la inconformidad del usuario por la lectura se  puede hacer</td>
-<td>Al  tomar la idea del usuario se podría agregar un vídeo o un audio</td>
-<td>Al agregar el vídeo o audio el usuario  podrá interactuar con las opciones  </td>
-<td>Se le facilitara al usuario la comprensión de  la información </td>
-</tr>
-<tr>
+
 
 </tr>
 
 </table>
-1. Motociclistas:estos son la mayoría de accidentes debemos mejor que los motocicletas sean menos accidentes & tarara de reducir sus intenciones
-2. Taxistas : esto los puede guiar para que tengas vías alternas & pueda como recoger pueda llevar a su pasajero con toda seguridad 
-3. particularices : esto les ayuda a que eviten llegar tarde a sus trabajos o casa estudio o empresa para poder tener una mejor calidad de desplazamiento. 
+
+
+
 
