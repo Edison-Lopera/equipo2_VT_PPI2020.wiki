@@ -3,4 +3,4 @@ En las siguientes imágenes se presentara el prototipo de baja fidelidad que se 
 
 
 
-![](70d4e929-2e99-4bbb-a58f-b1fc3ebbd6dc)
+70d4e929-2e99-4bbb-a58f-b1fc3ebbd6dc
