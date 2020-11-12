@@ -10,3 +10,5 @@ En las siguientes imágenes se presentara el prototipo de baja fidelidad que se 
 ![](https://i.picasion.com/pic90/93bdb4b2ff3c9391ed69879961ef4c4e.gif)
 
 ![](https://i.picasion.com/pic90/d080399450279af04ed405601912fe0b.gif)
+
+![](https://i.picasion.com/pic90/e5f03619acc8aa2522f037ea651d9874.gif)
