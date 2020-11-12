@@ -69,3 +69,9 @@ al respecto del proyecto  </td>
 </tr>
 
 </table>
+Acciones	Objeto	Contenido	Metadatos	Objeto Relacionado
+Crear,edita,ver,Eliminar	Cuenta	Información de cuentas	Usuario y contraseña	Sugerencias dirigidas
+Publicar, Registrar, Editar	Guía	Información	Fecha de inicio	Usuario registrado
+Ver, Publicar, Descargar	Vídeos y relatos	Tipos de convivencia	Fecha de publicación	Usuarios generales
+Ver y publicar	Barra informativa	Formas de tratos en familias	Fecha de publicación	Usuarios generales
+Ver	Guía de navegación	Uso de la pagina	Vídeo	Usuario registrado
